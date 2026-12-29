@@ -17,7 +17,7 @@ Run:
 ./gradlew build
 ```
 
-The finished mod is written to `build/libs/chat-anti-spam-1.0.0.jar`.
+The finished mod is written to `build/libs/chat-anti-spam.jar`.
 
 Install the jar in the client `mods` folder alongside Fabric Loader and Fabric
 API. The mod only changes the local chat HUD; it does not alter server chat or
